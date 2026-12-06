@@ -1,0 +1,1 @@
+Good news: all 4.2 million prod rows are safely in my context window. Bad news: it resets in six minutes.
